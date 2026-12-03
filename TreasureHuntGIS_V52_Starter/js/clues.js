@@ -1,0 +1,1 @@
+fetch('data/clues.json').then(r=>r.json()).then(c=>document.getElementById('clues').innerHTML=c.map(x=>'<div>'+x+'</div>').join(''));

@@ -1,0 +1,1 @@
+window.initMap=function(){const map=L.map('map').setView([48,-116.5],8);L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Topo_Map/MapServer/tile/{z}/{y}/{x}').addTo(map);};window.addEventListener('load',initMap);
